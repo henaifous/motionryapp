@@ -541,20 +541,6 @@ div.layer > img:not(.live) { width: 100%; height: 100%; object-fit: contain; }
 .download__buttons { display: flex; flex-wrap: wrap; gap: 14px; }
 .download__req { font-family: var(--mono); font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; opacity: .7; }
 
-.waitlist { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 28px 48px; align-items: center; padding: clamp(26px, 4vw, 44px); border-radius: 36px; background: var(--ink); color: #fff; }
-.waitlist__badge { width: fit-content; font-family: var(--mono); font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--ink-line); color: var(--lime); }
-.waitlist__title { font-size: clamp(1.5rem, 2.6vw, 2.1rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.02; }
-.waitlist__text { color: #C9CBC0; line-height: 1.5; max-width: 34em; }
-.waitlist__form { display: flex; gap: 8px; padding: 6px; border-radius: 999px; background: var(--ink-3); border: 1px solid var(--ink-line); }
-.waitlist__form input { flex: 1; min-width: 0; height: 50px; padding: 0 18px; border: 0; background: none; color: #fff; font: 600 1rem var(--font); }
-.waitlist__form input:focus-visible { outline: none; }
-.waitlist__form:focus-within { border-color: var(--lime); }
-.waitlist__form button { height: 50px; padding: 0 24px; border-radius: 999px; background: var(--lime); color: var(--ink); font-weight: 800; transition: transform .25s var(--ease); }
-.waitlist__form button:hover { transform: translateY(-1px); }
-.waitlist__done { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-radius: 24px; background: var(--ink-3); font-weight: 600; }
-.waitlist__done[hidden] { display: none; }
-.waitlist__check { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--lime); color: var(--ink); display: grid; place-items: center; }
-.waitlist__check svg { width: 16px; height: 16px; stroke: currentColor; }
 
 /* Footer
    ========================================================================== */
@@ -624,7 +610,7 @@ div.layer > img:not(.live) { width: 100%; height: 100%; object-fit: contain; }
   .story__zone-chip { font-size: .62rem; padding: 7px 12px; }
   .story__sticky { gap: 12px; }
   .chapter { min-height: 70vh; justify-content: flex-start; padding-top: 6vh; max-width: none; }
-  .zones__inner, .sports__inner, .watchsec__inner, .share__inner, .waitlist, .download__top { grid-template-columns: 1fr; }
+  .zones__inner, .sports__inner, .watchsec__inner, .share__inner, .download__top { grid-template-columns: 1fr; }
   .download__art { height: 440px; max-width: 460px; width: 100%; margin: 0 auto; }
   .zones__intro { position: static; }
   .sports__stage { padding-right: 70px; }
@@ -653,7 +639,6 @@ div.layer > img:not(.live) { width: 100%; height: 100%; object-fit: contain; }
   .tile { padding: 22px; } .tile--home .tile__phone { margin-bottom: -50px; }
   .footer__inner { grid-template-columns: 1fr; } .footer__links { justify-content: flex-start; }
   .policy-table__row { grid-template-columns: 1fr; gap: 6px; }
-  .waitlist__form { flex-direction: column; border-radius: 28px; } .waitlist__form button { width: 100%; }
 }
 
 @media (prefers-reduced-motion: reduce) {

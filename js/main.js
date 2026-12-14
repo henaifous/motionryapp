@@ -458,23 +458,6 @@ function initCycles() {
   });
 }
 
-/* Android waitlist
-   ========================================================================== */
-
-function initWaitlist() {
-  const form = $('[data-waitlist]');
-  const done = $('[data-waitlist-done]');
-  form.addEventListener('submit', (event) => {
-    event.preventDefault();
-    const email = form.elements.email.value.trim();
-    if (!email.includes('@')) return;
-    // TODO: send the address to the waitlist backend once it exists
-    $('[data-waitlist-email]', done).textContent = email;
-    form.hidden = true;
-    done.hidden = false;
-  });
-}
-
 /* Boot
    ========================================================================== */
 
@@ -488,4 +471,3 @@ initWatch();
 initBento();
 initCycles();
 initClips();
-initWaitlist();

@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Motionry · Heart Rate Zone App for iPhone &amp; Apple Watch</title>
-  <meta name="description" content="Heart rate zone app for iPhone and Apple Watch. Your zone fills the screen while you ride, run or walk, with GPS, Live Activity and Apple Health.">
+  <title>Motionry · Heart Rate Zone App for iPhone &amp; Android</title>
+  <meta name="description" content="Heart rate zone app for iPhone, Android, Apple Watch and Wear OS. Ride, run or walk with your zone on screen, GPS routes and health sync.">
   <meta name="theme-color" content="#0B0B0C">
   <link rel="canonical" href="https://motionryapp.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Motionry">
   <meta property="og:title" content="Motionry · Move by feel. Train by heart.">
-  <meta property="og:description" content="Your heart rate zone fills the screen while you ride, run or walk. Now on iPhone and Apple Watch.">
+  <meta property="og:description" content="Your heart rate zone fills the screen while you ride, run or walk. Now on iPhone, Android, Apple Watch and Wear OS.">
   <meta property="og:url" content="https://motionryapp.com/">
   <meta property="og:image" content="https://motionryapp.com/assets/img/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -47,24 +47,27 @@
         "name": "Motionry",
         "alternateName": "Motionry: Run, Ride, Walk",
         "url": "https://motionryapp.com/",
-        "description": "A heart rate zone app for iPhone and Apple Watch. Your zone fills the screen while you ride, run or walk, with GPS recording, a Lock Screen Live Activity, Apple Health sync and GPX and FIT export.",
+        "description": "A heart rate zone app for iPhone, Android, Apple Watch and Wear OS. Your zone fills the screen while you ride, run or walk, with GPS recording, health sync and GPX export.",
         "applicationCategory": "HealthApplication",
-        "operatingSystem": "iOS 26.0 or later",
+        "operatingSystem": "iOS 26.0 or later, Android 10 or later",
         "image": "https://motionryapp.com/assets/img/og.jpg",
         "screenshot": [
           "https://motionryapp.com/assets/img/screens/live-z3.webp",
           "https://motionryapp.com/assets/img/screens/route-hr.webp",
           "https://motionryapp.com/assets/img/screens/lock.webp"
         ],
-        "downloadUrl": "https://apps.apple.com/app/motionry-run-ride-walk/id6770678614",
-        "installUrl": "https://apps.apple.com/app/motionry-run-ride-walk/id6770678614",
+        "downloadUrl": ["https://apps.apple.com/app/motionry-run-ride-walk/id6770678614", "https://play.google.com/store/apps/details?id=io.shobaizi.motionry"],
+        "installUrl": ["https://apps.apple.com/app/motionry-run-ride-walk/id6770678614", "https://play.google.com/store/apps/details?id=io.shobaizi.motionry"],
         "featureList": [
           "Five live heart rate zones as a full-screen colour",
           "Ride, run and walk with GPS recording",
           "Apple Watch app",
-          "Lock Screen Live Activity",
-          "Apple Health sync",
-          "GPX and FIT export",
+          "Wear OS app",
+          "Lock Screen Live Activity (iPhone)",
+          "Apple Health sync (iPhone)",
+          "Health Connect sync (Android)",
+          "GPX export",
+          "FIT export (iPhone)",
           "Shareable route videos and images"
         ],
         "offers": {
@@ -90,6 +93,8 @@
 <body>
 
 <svg class="sprite" aria-hidden="true">
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M4 3.2c-.3.3-.5.7-.5 1.2v15.2c0 .5.2.9.5 1.2l8.6-8.8L4 3.2zm9.8 10l-8 8.2 10.9-6.1-2.9-2.1zm0-2.4l2.9-2.1L5.8 2.6l8 8.2zm1.2 1.2l3.4 2.5 2-1.1c1.2-.7 1.2-2.1 0-2.8l-2-1.1-3.4 2.5z"/></symbol>
+  <symbol id="i-get" viewBox="0 0 24 24"><path d="M12 4v11M6.5 10.5L12 16l5.5-5.5M5 20h14" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2.1 1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.2.1 2.3-.6 3.1-1.5z"/></symbol>
   <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-8-4.8-8-11A4.5 4.5 0 0 1 12 6.6a4.5 4.5 0 0 1 8 2.9c0 6.2-8 11-8 11z" fill="currentColor"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -122,7 +127,7 @@
       <a href="#pro" class="nav__link">Pro</a>
       <a href="/guides/" class="nav__link">Guides</a>
     </nav>
-    <a href="https://apps.apple.com/app/motionry-run-ride-walk/id6770678614" class="btn btn--lime btn--sm nav__cta"><svg><use href="#i-apple"/></svg><span>Get the app</span></a>
+    <a href="/download" class="btn btn--lime btn--sm nav__cta"><svg><use href="#i-get"/></svg><span>Get the app</span></a>
     <button class="nav__toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links" data-nav-toggle><span></span><span></span></button>
   </div>
 </header>
@@ -141,19 +146,23 @@
 
     <div class="container hero__inner">
       <div class="hero__copy">
-        <div class="eyebrow eyebrow--live" data-reveal="0"><span class="pulse-dot"></span>Ride · Run · Walk · Now on iPhone</div>
+        <div class="eyebrow eyebrow--live" data-reveal="0"><span class="pulse-dot"></span>Ride · Run · Walk · iPhone &amp; Android</div>
         <h1 class="display" data-reveal="1">Move by feel.<br>Train by <span class="hl-zone">heart.</span></h1>
-        <p class="lead lead--dark hero__lead" data-reveal="2">Your heart rate zone fills the screen while you ride, run or walk, so you can hold the right effort without checking numbers. GPS recording, Apple Watch, the Lock Screen and Apple Health, in one app.</p>
+        <p class="lead lead--dark hero__lead" data-reveal="2">Your heart rate zone fills the screen while you ride, run or walk, so you can hold the right effort without checking numbers. GPS recording, Apple Watch or Wear OS, and Apple Health or Health Connect, in one app.</p>
         <div class="hero__cta" data-reveal="3">
           <a href="https://apps.apple.com/app/motionry-run-ride-walk/id6770678614" class="store-btn">
             <svg class="store-btn__logo"><use href="#i-apple"/></svg>
             <span class="store-btn__text"><small>Download on the</small><strong>App Store</strong></span>
           </a>
+          <a href="https://play.google.com/store/apps/details?id=io.shobaizi.motionry" class="store-btn">
+            <svg class="store-btn__logo"><use href="#i-play"/></svg>
+            <span class="store-btn__text"><small>Get it on</small><strong>Google Play</strong></span>
+          </a>
           <a href="#story" class="btn btn--ghost btn--lg">See how it works<svg><use href="#i-arrow"/></svg></a>
         </div>
         <ul class="hero__facts" data-reveal="4">
           <li><strong>5</strong><span>heart rate zones</span></li>
-          <li><strong>iPhone + Watch</strong><span>one app, one history</span></li>
+          <li><strong>Phone + watch</strong><span>iPhone or Android</span></li>
           <li><strong>Free</strong><span>to download</span></li>
         </ul>
       </div>
@@ -194,8 +203,8 @@
   <!-- 02 Marquee -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee__track">
-      <span>Heart rate first</span><i></i><span>Ride</span><i></i><span>Run</span><i></i><span>Walk</span><i></i><span>Apple Watch</span><i></i><span>Lock Screen</span><i></i><span>Share in motion</span><i></i><span>Apple Health</span><i></i><span>GPX &amp; FIT</span><i></i>
-      <span>Heart rate first</span><i></i><span>Ride</span><i></i><span>Run</span><i></i><span>Walk</span><i></i><span>Apple Watch</span><i></i><span>Lock Screen</span><i></i><span>Share in motion</span><i></i><span>Apple Health</span><i></i><span>GPX &amp; FIT</span><i></i>
+      <span>Heart rate first</span><i></i><span>Ride</span><i></i><span>Run</span><i></i><span>Walk</span><i></i><span>Apple Watch</span><i></i><span>Wear OS</span><i></i><span>Lock Screen</span><i></i><span>Share in motion</span><i></i><span>Apple Health</span><i></i><span>Health Connect</span><i></i><span>GPX &amp; FIT</span><i></i>
+      <span>Heart rate first</span><i></i><span>Ride</span><i></i><span>Run</span><i></i><span>Walk</span><i></i><span>Apple Watch</span><i></i><span>Wear OS</span><i></i><span>Lock Screen</span><i></i><span>Share in motion</span><i></i><span>Apple Health</span><i></i><span>Health Connect</span><i></i><span>GPX &amp; FIT</span><i></i>
     </div>
   </div>
 
@@ -269,8 +278,8 @@
         <article class="chapter" data-chapter="lock">
           <div class="chapter__num mono">04 · Lock Screen</div>
           <h3 class="h3">Phone in your pocket. Zone on your Lock Screen.</h3>
-          <p>A Live Activity keeps your speed, heart rate and zone on the Lock Screen and in the Dynamic Island, with pause and lap a tap away. <a class="textlink" href="/lock-screen-live-activity/">See how it works.</a></p>
-          <ul class="chips"><li>Live Activity</li><li>Dynamic Island</li></ul>
+          <p>On iPhone, a Live Activity keeps your speed, heart rate and zone on the Lock Screen and in the Dynamic Island. On Android, the recording notification shows your live numbers. Pause and lap are a tap away on both. <a class="textlink" href="/lock-screen-live-activity/">See it on iPhone.</a></p>
+          <ul class="chips"><li>Live Activity</li><li>Dynamic Island</li><li>Android notification</li></ul>
         </article>
         <article class="chapter" data-chapter="share">
           <div class="chapter__num mono">05 · Share <span class="tag">Pro</span></div>
@@ -321,7 +330,7 @@
       <div class="sports__copy">
         <div class="eyebrow eyebrow--dark" data-reveal="0">Ride · Run · Walk</div>
         <h2 class="display-md" data-reveal="1">Pick a sport.<br>Same zones.</h2>
-        <p class="lead" data-reveal="2">The big number follows the sport: speed on a ride, pace on a run, steps on a walk. Auto-pause is on for rides and walks and off for runs. Everything lands in Apple Health.</p>
+        <p class="lead" data-reveal="2">The big number follows the sport: speed on a ride, pace on a run, steps on a walk. Auto-pause is on for rides and walks and off for runs. Your activities can land in Apple Health on iPhone or Health Connect on Android.</p>
         <div class="sport-tabs" role="tablist" aria-label="Sport" data-reveal="3">
           <button type="button" role="tab" class="is-active" data-sport="0" aria-selected="true"><svg><use href="#i-ride"/></svg>Ride</button>
           <button type="button" role="tab" data-sport="1" aria-selected="false"><svg><use href="#i-run"/></svg>Run</button>
@@ -369,9 +378,9 @@
         <div class="watchsec__dots" role="tablist" aria-label="Watch screens" data-watch-dots></div>
       </div>
       <div class="watchsec__copy">
-        <div class="eyebrow" data-reveal="0">Apple Watch</div>
+        <div class="eyebrow" data-reveal="0">Apple Watch · Wear OS</div>
         <h2 class="h1" data-reveal="1">Start on your wrist. Leave the phone in your pocket.</h2>
-        <p class="lead lead--dark" data-reveal="2">Each sport gets its own first page with elapsed time always visible. Turn the Crown for heart rate zones and sport extras. Cadence and stride come from the watch on runs. Finish on the wrist and the activity is waiting on your iPhone.</p>
+        <p class="lead lead--dark" data-reveal="2">On Apple Watch, each sport gets its own first page with elapsed time always visible. Turn the Crown for heart rate zones and sport extras. Cadence and stride come from the watch on runs. Finish on the wrist and the activity is waiting on your iPhone. On Wear OS, a live screen shows your zone arc with speed, pace or steps, then syncs with your phone.</p>
         <p class="watchsec__caption mono" data-watch-caption>Pick a sport</p>
       </div>
     </div>
@@ -383,7 +392,7 @@
       <div class="share__copy">
         <div class="eyebrow eyebrow--dark" data-reveal="0">Share <span class="tag">Pro</span></div>
         <h2 class="display-md" data-reveal="1">Share routes that move.</h2>
-        <p class="lead" data-reveal="2">Post a 2D or 3D flyover of your route, or put a transparent path sticker on your own photo. Pick the stats, light or dark, and 10, 15 or 30 seconds, then send it from the iOS share sheet. Free riders can share the map image.</p>
+        <p class="lead" data-reveal="2">Post a 2D or 3D flyover of your route, or put a transparent path sticker on your own photo. Pick the stats, light or dark, and 10, 15 or 30 seconds, then send it from your phone's share sheet. On iPhone, free riders can share the map image.</p>
         <ul class="share__formats" data-reveal="3">
           <li><b>2D</b><span>video</span></li>
           <li><b>3D</b><span>video</span></li>
@@ -465,7 +474,7 @@
           <div class="drag" data-drag>
             <div class="drag__track"><span class="drag__hint">Drag to finish</span><span class="drag__chevrons" aria-hidden="true">›››</span></div>
             <button type="button" class="drag__handle" aria-label="Drag to finish" data-drag-handle><svg><use href="#i-arrow"/></svg></button>
-            <div class="drag__done" aria-live="polite"><svg><use href="#i-check"/></svg>Saved to Apple Health</div>
+            <div class="drag__done" aria-live="polite"><svg><use href="#i-check"/></svg>Activity saved</div>
           </div>
         </article>
 
@@ -473,7 +482,7 @@
           <div class="tile__label">Heart rate from</div>
           <button type="button" class="source is-active" data-source="0" aria-pressed="true">
             <span class="source__icon"><span class="source__watch"></span></span>
-            <span class="source__text"><strong>Apple Watch</strong><span>no strap needed</span></span>
+            <span class="source__text"><strong>Your watch</strong><span>Apple Watch or Wear OS</span></span>
             <span class="source__check"><svg><use href="#i-check"/></svg></span>
           </button>
           <button type="button" class="source" data-source="1" aria-pressed="false">
@@ -485,12 +494,12 @@
 
         <article class="tile tile--export" data-reveal="2">
           <div class="tile__label">Take it with you</div>
-          <h3 class="h4"><a href="/gpx-fit-export/">Export any activity as GPX or FIT.</a></h3>
+          <h3 class="h4"><a href="/gpx-fit-export/">Export your route as GPX. On iPhone, FIT too.</a></h3>
           <div class="files"><span><svg><use href="#i-file"/></svg>.gpx</span><span><svg><use href="#i-file"/></svg>.fit</span></div>
         </article>
 
         <article class="tile tile--wide tile--health" data-reveal="0">
-          <div class="tile__brandrow"><span class="health-icon"><svg><use href="#i-heart"/></svg></span><span class="tile__label">Apple Health</span></div>
+          <div class="tile__brandrow"><span class="health-icon"><svg><use href="#i-heart"/></svg></span><span class="tile__label">Apple Health · Health Connect</span></div>
           <div class="tile__headline">Read on your phone, never sent to our servers.</div>
           <ul class="chips chips--light">
             <li>Writes rides, runs, walks and routes</li>
@@ -510,7 +519,7 @@
           <div class="eyebrow" data-reveal="0">Privacy</div>
           <h2 class="h1" data-reveal="1">Your heart stays on your phone.</h2>
         </div>
-        <p class="lead lead--dark" data-reveal="2">Your heart rate, routes and Health records stay on your phone. Every permission is explained before iOS asks, and each one can be skipped.</p>
+        <p class="lead lead--dark" data-reveal="2">Your heart rate, routes and Health records stay on your phone. Every permission is explained before your phone asks, and each one can be skipped.</p>
       </div>
       <div class="privacy-cards">
         <article class="privacy-card" data-reveal="0">
@@ -519,19 +528,19 @@
           <ul class="privacy-card__items"><li>Draws your route and measures speed and distance</li><li>Switches off the moment a ride ends</li></ul>
         </article>
         <article class="privacy-card" data-reveal="1">
-          <div class="privacy-card__meta"><span class="privacy-card__tag">Motionry writes</span><span class="privacy-card__src">Apple Health</span></div>
+          <div class="privacy-card__meta"><span class="privacy-card__tag">Motionry writes</span><span class="privacy-card__src">Apple Health · Health Connect</span></div>
           <h3 class="h4">Your rides land in Health.</h3>
           <ul class="privacy-card__items"><li>Rides, runs and walks with routes</li><li>Active energy, heart rate samples</li></ul>
         </article>
         <article class="privacy-card" data-reveal="2">
-          <div class="privacy-card__meta"><span class="privacy-card__tag">Motionry reads</span><span class="privacy-card__src">Apple Health</span></div>
+          <div class="privacy-card__meta"><span class="privacy-card__tag">Motionry reads</span><span class="privacy-card__src">Apple Health · Health Connect</span></div>
           <h3 class="h4">Only what zones need.</h3>
-          <ul class="privacy-card__items"><li>Heart rate, resting heart rate, steps</li><li>Date of birth and weight</li></ul>
+          <ul class="privacy-card__items"><li>Heart rate and resting heart rate</li><li>Steps, date of birth and weight on iPhone</li></ul>
         </article>
         <article class="privacy-card" data-reveal="3">
           <div class="privacy-card__meta"><span class="privacy-card__tag">Sensors</span><span class="privacy-card__src">Bluetooth</span></div>
           <h3 class="h4">Asked only when you connect.</h3>
-          <ul class="privacy-card__items"><li>Apple Watch works without it</li><li>Chest straps like Polar H10 ask on Connect</li></ul>
+          <ul class="privacy-card__items"><li>Apple Watch and Wear OS work without it</li><li>Chest straps like Polar H10 ask on Connect</li></ul>
         </article>
       </div>
       <div class="note" data-reveal="0">
@@ -539,7 +548,7 @@
           <div class="privacy-card__meta"><span class="privacy-card__tag">Analytics</span><span class="privacy-card__src">Google Analytics for Firebase</span></div>
           <p>Motionry sends anonymous usage stats, like which screens open and which features get used, so we can fix and improve the app. It never sends your name, routes, heart rate, Health records or advertising ID, and there are no ads.</p>
         </div>
-        <a href="privacy.html" class="btn btn--lime btn--lg">Privacy policy</a>
+        <div class="page-actions"><a href="privacy.html" class="btn btn--lime btn--lg">iPhone privacy</a><a href="/privacy-android/" class="btn btn--lime btn--lg">Android privacy</a></div>
       </div>
     </div>
   </section>
@@ -547,7 +556,8 @@
   <!-- 10 Pro -->
   <section id="pro" class="section pro">
     <div class="container stack-48">
-      <h2 class="h1 measure-760" data-reveal="0">Free to download. Pro inside the app.</h2>
+      <h2 class="h1 measure-760" data-reveal="0">Free to download. Pro on iPhone.</h2>
+      <p class="lead" data-reveal="1">The plans below are for iPhone. The Android app has no subscription: every feature is free.</p>
       <div class="plans">
         <div class="plan" data-reveal="0">
           <div>
@@ -610,9 +620,14 @@
             <svg class="store-btn__logo"><use href="#i-apple"/></svg>
             <span class="store-btn__text"><small>Download on the</small><strong>App Store</strong></span>
           </a>
+          <a href="https://play.google.com/store/apps/details?id=io.shobaizi.motionry" class="store-btn store-btn--ink">
+            <svg class="store-btn__logo"><use href="#i-play"/></svg>
+            <span class="store-btn__text"><small>Get it on</small><strong>Google Play</strong></span>
+          </a>
           <a href="#story" class="btn btn--outline btn--lg">See how it works<svg><use href="#i-arrow"/></svg></a>
         </div>
-        <p class="download__req" data-reveal="3">Requires iOS 26. Apple Watch optional.</p>
+        <p class="download__req" id="android" data-reveal="3">iOS 26 or Android 10 and later. Watch optional.</p>
+        <p data-reveal="3">Screens on this page are from iPhone. Some features differ on Android.</p>
       </div>
       <div class="download__art" aria-hidden="true" data-reveal="1">
         <div class="phone download__phone download__phone--a" style="--w: min(40vw, 236px)"><div class="phone__screen"><img src="assets/img/mockups/mockup-route-hr.webp" alt="" width="735" height="1500" loading="lazy"></div></div>
@@ -620,22 +635,6 @@
       </div>
       </div>
 
-      <div id="android" class="waitlist" data-reveal="1">
-        <div class="stack-14">
-          <div class="waitlist__badge">Android · Coming soon</div>
-          <h3 class="waitlist__title">On Android? We're building it now.</h3>
-          <p class="waitlist__text">Same zones, same sports, with Health Connect sync. Leave your email and we'll send one message when it's on Google Play.</p>
-        </div>
-        <form class="waitlist__form" data-waitlist>
-          <label class="sr-only" for="waitlist-email">Email</label>
-          <input id="waitlist-email" type="email" name="email" required placeholder="you@email.com" autocomplete="email">
-          <button type="submit">Notify me</button>
-        </form>
-        <div class="waitlist__done" data-waitlist-done hidden>
-          <span class="waitlist__check"><svg><use href="#i-check"/></svg></span>
-          <span>You're on the list. We'll email <span data-waitlist-email></span>.</span>
-        </div>
-      </div>
     </div>
   </section>
 </main>
@@ -654,10 +653,11 @@
       <a href="/lock-screen-live-activity/">Lock Screen</a>
       <a href="/support/">Support</a>
       <a href="/privacy.html">Privacy</a>
+      <a href="/privacy-android/">Privacy (Android)</a>
       <a href="/terms/">Terms</a>
       <a href="https://www.instagram.com/motionry.app/" target="_blank" rel="noopener">Instagram</a>
     </nav>
-    <p class="footer__legal">© 2026 Motionry. Apple, the Apple logo, iPhone and Apple Watch are trademarks of Apple Inc.</p>
+    <p class="footer__legal">© 2026 Motionry. Apple, the Apple logo, iPhone and Apple Watch are trademarks of Apple Inc. Google Play, the Google Play logo, Android, Wear OS and Health Connect are trademarks of Google LLC.</p>
   </div>
 </footer>
 
