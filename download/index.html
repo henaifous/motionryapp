@@ -47,6 +47,7 @@
     (function () {
       var ua = navigator.userAgent;
       var ios = "https://apps.apple.com/app/motionry-run-ride-walk/id6770678614";
+      var android = "https://play.google.com/store/apps/details?id=io.shobaizi.motionry";
       // Campaign names exactly as created in App Store Connect, capitals included.
       var campaigns = { instagram: "instagram", youtube: "YouTube", tiktok: "TikTok" };
       var source = findSource();
@@ -54,9 +55,12 @@
       if (source) {
         // App Store Connect reports these visits under the campaign named in ct.
         ios = "https://apps.apple.com/app/apple-store/id6770678614?pt=125944769&ct=" + campaigns[source] + "&mt=8";
+        // Play Console reads the utm_ parameters; referrer carries the same values through the install.
+        var utm = "utm_source=" + source + "&utm_medium=social&utm_campaign=download_page";
+        android += "&" + utm + "&referrer=" + encodeURIComponent(utm);
       }
       if (/android/i.test(ua)) {
-        target = "https://play.google.com/store/apps/details?id=io.shobaizi.motionry";
+        target = android;
       } else if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
         // iPadOS Safari calls itself a Macintosh, so touch support tells it apart from a Mac.
         target = ios;
@@ -67,6 +71,7 @@
       }
       document.addEventListener("DOMContentLoaded", function () {
         document.getElementById("ios-link").href = ios;
+        document.getElementById("android-link").href = android;
       });
 
       // Share /download?from=instagram, ?from=youtube or ?from=tiktok. Without a tag, fall back to
@@ -87,7 +92,7 @@
     <h1>Get Motionry</h1>
     <p>Ride, run and walk with your heart rate zone. Pick your phone.</p>
     <a class="btn" id="ios-link" href="https://apps.apple.com/app/motionry-run-ride-walk/id6770678614">iPhone: App Store</a>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=io.shobaizi.motionry">Android: Google Play</a>
+    <a class="btn" id="android-link" href="https://play.google.com/store/apps/details?id=io.shobaizi.motionry">Android: Google Play</a>
     <a class="home" href="/">Back to motionryapp.com</a>
   </main>
 </body>
